@@ -1,0 +1,26 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/pine-mood",
+  "version": "1.0.0",
+  "name": "Pine Mood",
+  "author": "@lenspack-spec",
+  "summary": "Deep forest greens pulled toward teal, quiet colour, rich shadows.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "vignette",
+      "intensity": 0.3,
+      "params": {
+        "midpoint": 0.5,
+        "feather": 0.7
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

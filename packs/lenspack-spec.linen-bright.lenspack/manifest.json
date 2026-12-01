@@ -1,0 +1,16 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/linen-bright",
+  "version": "1.0.0",
+  "name": "Linen Bright",
+  "author": "@lenspack-spec",
+  "summary": "Airy and clean: brighter mids, white whites, colour a little quieter.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "thumbnail": "thumb.png"
+}

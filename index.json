@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "sequence": 2,
+  "sequence": 3,
   "packs": [
     {
       "name": "Sunset Fade",
@@ -14,6 +14,26 @@
       "lenspack": 1,
       "id": "legacy:7bd9c1a7b37fafc1",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "Butterfly Crown",
+      "author": "@lens",
+      "summary": "Pastel butterflies flutter in a ring behind your head; one lands in your hair.",
+      "fileName": "lens.butterfly-crown.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lens.butterfly-crown.lenspack",
+      "sha256": "a19d81ba15d2a7a43b62491bff79367abc3edc83d4cc07947939547a87a0d24a",
+      "id": "@lens/butterfly-crown",
+      "version": "1.0.0",
+      "size": 215970,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lens.butterfly-crown.lenspack/thumb.png",
+      "featured": true,
+      "faces": true
     },
     {
       "name": "Gold Leaf Crown",
@@ -32,7 +52,6 @@
         "faceTracking"
       ],
       "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lens.gold-leaf-crown.lenspack/thumb.png",
-      "featured": true,
       "faces": true,
       "localized": {
         "fr": {
@@ -42,6 +61,26 @@
           "name": "Corona de pan de oro"
         }
       }
+    },
+    {
+      "name": "Heart Shades",
+      "author": "@lens",
+      "summary": "Heart-shaped rose-tint shades that turn with your head, on a soft pink glow.",
+      "fileName": "lens.heart-shades.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lens.heart-shades.lenspack",
+      "sha256": "8614680a06c470469213e83cac57c2b5bfa7e4bdbde5451ff1f09448f3ab0783",
+      "id": "@lens/heart-shades",
+      "version": "1.0.0",
+      "size": 88320,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lens.heart-shades.lenspack/thumb.png",
+      "featured": true,
+      "faces": true
     },
     {
       "name": "Round Shades",
@@ -87,7 +126,6 @@
         "faceTracking"
       ],
       "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lens.soft-halo.lenspack/thumb.png",
-      "featured": true,
       "faces": true,
       "localized": {
         "fr": {
@@ -126,6 +164,59 @@
       }
     },
     {
+      "name": "Blown Kiss",
+      "author": "@lenspack-spec",
+      "summary": "Pout a kiss and hearts float up; wink and your eyes sparkle.",
+      "fileName": "lenspack-spec.blown-kiss.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.blown-kiss.lenspack",
+      "sha256": "1722607d16beee73947684bb3996a791c02243cf14cf0586dbeda528e17d0f7b",
+      "id": "@lenspack-spec/blown-kiss",
+      "version": "1.0.0",
+      "size": 101582,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.blown-kiss.lenspack/thumb.png",
+      "faces": true
+    },
+    {
+      "name": "Blue Hour",
+      "author": "@lenspack-spec",
+      "summary": "Cool, calm dusk: navy shadows and a hint of violet.",
+      "fileName": "lenspack-spec.blue-hour.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.blue-hour.lenspack",
+      "sha256": "5f68cb0e3fb6618afc4e8158e682a5f847acec0a58cbb1e0c3ae1af5913713cd",
+      "id": "@lenspack-spec/blue-hour",
+      "version": "1.0.0",
+      "size": 67202,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.blue-hour.lenspack/thumb.png"
+    },
+    {
+      "name": "Bunny Ears",
+      "author": "@lenspack-spec",
+      "summary": "Soft bunny ears that rise from behind your head and turn with it, and rosy cheeks.",
+      "fileName": "lenspack-spec.bunny-ears.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.bunny-ears.lenspack",
+      "sha256": "eb1147781cd957bf09e9fcc59c54304454854472bcde5171fce7f637f144d617",
+      "id": "@lenspack-spec/bunny-ears",
+      "version": "1.0.0",
+      "size": 75941,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.bunny-ears.lenspack/thumb.png",
+      "faces": true
+    },
+    {
       "name": "Confetti Pop",
       "author": "@lenspack-spec",
       "summary": "Open your mouth and confetti bursts out, once each time.",
@@ -150,15 +241,83 @@
       }
     },
     {
+      "name": "Disposable",
+      "author": "@lenspack-spec",
+      "summary": "On-camera flash at a party: punchy, warm, dark corners, big grain.",
+      "fileName": "lenspack-spec.disposable.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.disposable.lenspack",
+      "sha256": "02579eb0da54b7ea0fd8272f8fdf523a31071f70e27a3f1b6ff7a2435b38ea22",
+      "id": "@lenspack-spec/disposable",
+      "version": "1.0.0",
+      "size": 173352,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.disposable.lenspack/thumb.png"
+    },
+    {
+      "name": "Dreamy Portrait",
+      "author": "@lenspack-spec",
+      "summary": "Your background melts into a soft blur, highlights glow, skin stays true.",
+      "fileName": "lenspack-spec.dreamy-portrait.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.dreamy-portrait.lenspack",
+      "sha256": "f1d79eb4c6c99a6982814b96e845cc00d13e1536f48343fde185c6d55d77ac8c",
+      "id": "@lenspack-spec/dreamy-portrait",
+      "version": "1.0.0",
+      "size": 88015,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.dreamy-portrait.lenspack/thumb.png",
+      "featured": true,
+      "faces": true
+    },
+    {
+      "name": "Expired Roll",
+      "author": "@lenspack-spec",
+      "summary": "An old roll found in a drawer: faded, magenta highlights, green shadows, grain.",
+      "fileName": "lenspack-spec.expired-roll.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.expired-roll.lenspack",
+      "sha256": "cb6a55bf3aa9b0e2ae586d293e4279e58bbe3e86fcb0ea534ebda8442d5f5a00",
+      "id": "@lenspack-spec/expired-roll",
+      "version": "1.0.0",
+      "size": 172271,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.expired-roll.lenspack/thumb.png",
+      "featured": true
+    },
+    {
+      "name": "Flower Crowns",
+      "author": "@lenspack-spec",
+      "summary": "A crown of flowers on every face, each person in their own colours.",
+      "fileName": "lenspack-spec.flower-crowns.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.flower-crowns.lenspack",
+      "sha256": "4cc1c0dba29f611da992e4557465b80bf67dd3e9f2a8b5da07904f5202cf93c4",
+      "id": "@lenspack-spec/flower-crowns",
+      "version": "1.0.0",
+      "size": 154533,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.flower-crowns.lenspack/thumb.png",
+      "featured": true,
+      "faces": true
+    },
+    {
       "name": "Garden P3",
       "author": "@lenspack-spec",
       "summary": "Lush greens graded in Display P3, skin left alone.",
       "fileName": "lenspack-spec.garden-p3.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.garden-p3.lenspack",
-      "sha256": "1920dfdad7aa46db5eded66b16670085fcca82b1789f00ba9bca3ea860552610",
+      "sha256": "c10d13d476a29503cc4d4efe63c128cb5221065c253bb879975f6160707965af",
       "id": "@lenspack-spec/garden-p3",
-      "version": "1.0.0",
-      "size": 36699,
+      "version": "1.0.1",
+      "size": 40066,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
@@ -170,15 +329,14 @@
       "summary": "Teal shadows, warm highlights, a firm contrast.",
       "fileName": "lenspack-spec.harbour-teal.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.harbour-teal.lenspack",
-      "sha256": "585d961045814bd5da0b40a2a2e2fec829991ff1a04a483d8e0b435643b29e86",
+      "sha256": "2b0a7122ef0e15f122cc6a99372f5b29a9d36274e2a8a95153c20dcfd9352184",
       "id": "@lenspack-spec/harbour-teal",
-      "version": "1.0.0",
-      "size": 61446,
+      "version": "1.0.1",
+      "size": 136740,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
       "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.harbour-teal.lenspack/thumb.png",
-      "featured": true,
       "localized": {
         "fr": {
           "name": "Port sarcelle"
@@ -189,19 +347,80 @@
       }
     },
     {
+      "name": "Home Movie",
+      "author": "@lenspack-spec",
+      "summary": "A faded family reel: warm yellow cast, soft blacks, heavy grain, dark corners.",
+      "fileName": "lenspack-spec.home-movie.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.home-movie.lenspack",
+      "sha256": "3476cafdea22f850f9d4dc7af12ae4774e3ac4e0c2b70aea58569c602dc492f5",
+      "id": "@lenspack-spec/home-movie",
+      "version": "1.0.0",
+      "size": 188775,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.home-movie.lenspack/thumb.png"
+    },
+    {
+      "name": "Late Sun",
+      "author": "@lenspack-spec",
+      "summary": "Low golden light: amber highlights, soft brown shadows.",
+      "fileName": "lenspack-spec.late-sun.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.late-sun.lenspack",
+      "sha256": "5ca33c342645c9512c3abb3bc6f54fcafba438cf5c60cacdb8e23418ff63dd7c",
+      "id": "@lenspack-spec/late-sun",
+      "version": "1.0.0",
+      "size": 64439,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.late-sun.lenspack/thumb.png",
+      "featured": true
+    },
+    {
+      "name": "Linen Bright",
+      "author": "@lenspack-spec",
+      "summary": "Airy and clean: brighter mids, white whites, colour a little quieter.",
+      "fileName": "lenspack-spec.linen-bright.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.linen-bright.lenspack",
+      "sha256": "c2c12b0bebad740d488f134c5afa63f4ed3ab69c5ee27f6dd048c0798e7fb1a6",
+      "id": "@lenspack-spec/linen-bright",
+      "version": "1.0.0",
+      "size": 67852,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.linen-bright.lenspack/thumb.png"
+    },
+    {
       "name": "Log to Daylight",
       "author": "@lenspack-spec",
       "summary": "For Apple Log footage: a gentle daylight rendering to Rec.709.",
       "fileName": "lenspack-spec.log-to-daylight.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.log-to-daylight.lenspack",
-      "sha256": "f3cd6bee3485233e4b0d3465aa4f6df4097d571f87409c26579aed559cdfee1a",
+      "sha256": "1a303f1112e49f1927e09842a9de01b43de5289ac18fef521d1ab515af09be98",
       "id": "@lenspack-spec/log-to-daylight",
-      "version": "1.0.0",
-      "size": 207550,
+      "version": "1.0.1",
+      "size": 209752,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
       "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.log-to-daylight.lenspack/thumb.png"
+    },
+    {
+      "name": "Neon Rain",
+      "author": "@lenspack-spec",
+      "summary": "City night: teal shadows, magenta highlights that glow.",
+      "fileName": "lenspack-spec.neon-rain.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.neon-rain.lenspack",
+      "sha256": "6dc285c5b82df709b1911316a3437582f6ba7f589f497952b153295e9e286c6d",
+      "id": "@lenspack-spec/neon-rain",
+      "version": "1.0.0",
+      "size": 65550,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.neon-rain.lenspack/thumb.png"
     },
     {
       "name": "Night Market",
@@ -209,15 +428,14 @@
       "summary": "Warm neon highlights that bloom and halate; deep, clean shadows.",
       "fileName": "lenspack-spec.night-market.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.night-market.lenspack",
-      "sha256": "111f9d1e5fd578d66adfa9324aa13e6bbca3cd4e7585a814be49586e87155931",
+      "sha256": "b04abb45a7642935cbd0460bff97b7495bd88ec6a8d74d72b0c16b10997998d2",
       "id": "@lenspack-spec/night-market",
-      "version": "1.0.0",
-      "size": 47726,
+      "version": "1.0.1",
+      "size": 54645,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
-      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.night-market.lenspack/thumb.png",
-      "featured": true
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.night-market.lenspack/thumb.png"
     },
     {
       "name": "Paper Matte",
@@ -225,10 +443,10 @@
       "summary": "Lifted blacks, low contrast, fine grain, a touch warm.",
       "fileName": "lenspack-spec.paper-matte.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.paper-matte.lenspack",
-      "sha256": "19fa9276d66abb75a327ff95d36cd765f45126eb8ea52c49a10ca730a5e6fdc1",
+      "sha256": "5a10ef5dcad9bf9e1c9fa342a7b71fcfd11dbe5a1a8f344fd433f55e7ee562d7",
       "id": "@lenspack-spec/paper-matte",
-      "version": "1.0.0",
-      "size": 10076,
+      "version": "1.0.1",
+      "size": 119911,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
@@ -264,17 +482,78 @@
       "summary": "A crown on every face, with a little bloom and grain.",
       "fileName": "lenspack-spec.party-crown.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.party-crown.lenspack",
-      "sha256": "e178eb0e8bbeeca0f30db0fdc65de168b1deb24f1351413387410f45cdac44d0",
+      "sha256": "f36d474d3dab18f777fb182279ff22eab06ec245e042f711b364196ca46b3f47",
       "id": "@lenspack-spec/party-crown",
-      "version": "1.0.0",
-      "size": 690,
+      "version": "1.1.0",
+      "size": 33417,
       "license": "CC-BY-4.0",
       "kind": "pack",
       "lenspack": 4,
       "requires": [
         "faceTracking"
       ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.party-crown.lenspack/thumb.png",
       "faces": true
+    },
+    {
+      "name": "Pastel Portrait",
+      "author": "@lenspack-spec",
+      "summary": "A portrait film's soft palette: warm skin, pastel greens, creamy highlights.",
+      "fileName": "lenspack-spec.pastel-portrait.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.pastel-portrait.lenspack",
+      "sha256": "bb6ee2bae14a03fee0fce887ebb9da9277fde5a748cedec2740fc249055e458d",
+      "id": "@lenspack-spec/pastel-portrait",
+      "version": "1.0.0",
+      "size": 153184,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.pastel-portrait.lenspack/thumb.png"
+    },
+    {
+      "name": "Peach Fizz",
+      "author": "@lenspack-spec",
+      "summary": "Pastel and lifted: peachy mids, creamy highlights, a fine grain.",
+      "fileName": "lenspack-spec.peach-fizz.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.peach-fizz.lenspack",
+      "sha256": "3114006bca25f20aed759e31cd5498647b0c608e911b87fe5ed633d37151b979",
+      "id": "@lenspack-spec/peach-fizz",
+      "version": "1.0.0",
+      "size": 133664,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.peach-fizz.lenspack/thumb.png"
+    },
+    {
+      "name": "Pine Mood",
+      "author": "@lenspack-spec",
+      "summary": "Deep forest greens pulled toward teal, quiet colour, rich shadows.",
+      "fileName": "lenspack-spec.pine-mood.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.pine-mood.lenspack",
+      "sha256": "9e16c5904977502d330b69b0d44dd6bc06909ed8f23322c70bbbc996c3e0cad8",
+      "id": "@lenspack-spec/pine-mood",
+      "version": "1.0.0",
+      "size": 84556,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.pine-mood.lenspack/thumb.png"
+    },
+    {
+      "name": "Pushed Grit",
+      "author": "@lenspack-spec",
+      "summary": "Black and white pushed two stops: hard contrast, inky blacks, clumpy grain.",
+      "fileName": "lenspack-spec.pushed-grit.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.pushed-grit.lenspack",
+      "sha256": "e1baf07cc982a20dcccf91586b5c4cc3eb74b58ee483e76770a92b384173df61",
+      "id": "@lenspack-spec/pushed-grit",
+      "version": "1.0.0",
+      "size": 138089,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.pushed-grit.lenspack/thumb.png"
     },
     {
       "name": "Rosy Blush",
@@ -301,10 +580,10 @@
       "summary": "Black and white with a silver sheen, fine grain and a feathered vignette.",
       "fileName": "lenspack-spec.silver-mono.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.silver-mono.lenspack",
-      "sha256": "2b333b757a8d318d3d948d7cc26d4ccdf36743ee7f25bf9e96aba6db4939c64b",
+      "sha256": "aa4f249dc60a9ac7c71c76fd0ec2cee69c8de71247da86c4623796bd7c69ff07",
       "id": "@lenspack-spec/silver-mono",
-      "version": "1.0.0",
-      "size": 64738,
+      "version": "1.0.1",
+      "size": 153545,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
@@ -314,6 +593,74 @@
           "name": "Argent mono"
         }
       }
+    },
+    {
+      "name": "Stardust",
+      "author": "@lenspack-spec",
+      "summary": "Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter needs the front camera of a Face ID iPhone.",
+      "fileName": "lenspack-spec.stardust.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.stardust.lenspack",
+      "sha256": "037c41a380ceb674358522952650b8a5c04675cf69c52eee8fc1d4a17673356a",
+      "id": "@lenspack-spec/stardust",
+      "version": "1.0.0",
+      "size": 295364,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.stardust.lenspack/thumb.png",
+      "faces": true
+    },
+    {
+      "name": "Sun Freckles",
+      "author": "@lenspack-spec",
+      "summary": "Freckles across your nose and cheeks and a warm, sunny grade. The freckles need the front camera of a Face ID iPhone.",
+      "fileName": "lenspack-spec.sun-freckles.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.sun-freckles.lenspack",
+      "sha256": "2471e76238e99cb3d0a0a16b35f86b332ecbc01718940e1ba55c93c43dc4069c",
+      "id": "@lenspack-spec/sun-freckles",
+      "version": "1.0.0",
+      "size": 122456,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "requires": [
+        "faceTracking"
+      ],
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.sun-freckles.lenspack/thumb.png",
+      "faces": true
+    },
+    {
+      "name": "Terracotta",
+      "author": "@lenspack-spec",
+      "summary": "Sunbaked clay: oranges forward, skies dusty, greens olive.",
+      "fileName": "lenspack-spec.terracotta.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.terracotta.lenspack",
+      "sha256": "a1d162123597f078e85c80f90fe4d96c3d71ca762464b6af860e4641c01fe11a",
+      "id": "@lenspack-spec/terracotta",
+      "version": "1.0.0",
+      "size": 64776,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.terracotta.lenspack/thumb.png"
+    },
+    {
+      "name": "Tungsten Night",
+      "author": "@lenspack-spec",
+      "summary": "Cinema at night: cyan shadows, warm lights that halate red.",
+      "fileName": "lenspack-spec.tungsten-night.lenspack",
+      "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.tungsten-night.lenspack",
+      "sha256": "06781de85a7efcdd195aebed9d7279464514894ed403892aa19bedd6b95066e6",
+      "id": "@lenspack-spec/tungsten-night",
+      "version": "1.0.0",
+      "size": 165286,
+      "license": "CC0-1.0",
+      "kind": "pack",
+      "lenspack": 4,
+      "thumbnail": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/packs/lenspack-spec.tungsten-night.lenspack/thumb.png"
     }
   ]
 }

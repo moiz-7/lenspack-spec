@@ -1,7 +1,7 @@
 {
   "lenspack": 4,
   "id": "@lenspack-spec/paper-matte",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Paper Matte",
   "author": "@lenspack-spec",
   "summary": "Lifted blacks, low contrast, fine grain, a touch warm.",

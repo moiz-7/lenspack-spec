@@ -1,0 +1,43 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/disposable",
+  "version": "1.0.0",
+  "name": "Disposable",
+  "author": "@lenspack-spec",
+  "summary": "On-camera flash at a party: punchy, warm, dark corners, big grain.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.15,
+      "params": {
+        "threshold": 0.8,
+        "radius": 0.015
+      }
+    },
+    {
+      "type": "vignette",
+      "intensity": 0.5,
+      "params": {
+        "midpoint": 0.45,
+        "feather": 0.6
+      }
+    },
+    {
+      "type": "grain",
+      "intensity": 0.45,
+      "params": {
+        "size": 0.0018,
+        "roughness": 0.6,
+        "chroma": 0.25
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

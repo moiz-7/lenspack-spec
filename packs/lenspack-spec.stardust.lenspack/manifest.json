@@ -1,0 +1,39 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/stardust",
+  "version": "1.0.0",
+  "name": "Stardust",
+  "author": "@lenspack-spec",
+  "summary": "Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter needs the front camera of a Face ID iPhone.",
+  "license": "CC0-1.0",
+  "required": [
+    "facePaint"
+  ],
+  "requires": [
+    "faceTracking"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.3,
+      "params": {
+        "threshold": 0.7,
+        "radius": 0.02
+      }
+    }
+  ],
+  "facePaint": {
+    "image": "dust0.png",
+    "frames": [
+      "dust1.png",
+      "dust2.png"
+    ],
+    "fps": 6,
+    "blend": "screen",
+    "opacity": 0.9
+  },
+  "thumbnail": "thumb.png"
+}

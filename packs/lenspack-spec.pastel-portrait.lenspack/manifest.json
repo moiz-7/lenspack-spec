@@ -1,0 +1,36 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/pastel-portrait",
+  "version": "1.0.0",
+  "name": "Pastel Portrait",
+  "author": "@lenspack-spec",
+  "summary": "A portrait film's soft palette: warm skin, pastel greens, creamy highlights.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "halation",
+      "intensity": 0.15,
+      "params": {
+        "threshold": 0.8,
+        "radius": 0.01
+      }
+    },
+    {
+      "type": "grain",
+      "intensity": 0.2,
+      "params": {
+        "size": 0.0011,
+        "roughness": 0.4,
+        "chroma": 0.1
+      }
+    }
+  ],
+  "skinProtect": 0.3,
+  "thumbnail": "thumb.png"
+}

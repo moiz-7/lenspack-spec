@@ -1,0 +1,43 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/home-movie",
+  "version": "1.0.0",
+  "name": "Home Movie",
+  "author": "@lenspack-spec",
+  "summary": "A faded family reel: warm yellow cast, soft blacks, heavy grain, dark corners.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "halation",
+      "intensity": 0.2,
+      "params": {
+        "threshold": 0.75,
+        "radius": 0.015
+      }
+    },
+    {
+      "type": "vignette",
+      "intensity": 0.55,
+      "params": {
+        "midpoint": 0.4,
+        "feather": 0.8
+      }
+    },
+    {
+      "type": "grain",
+      "intensity": 0.6,
+      "params": {
+        "size": 0.0025,
+        "roughness": 0.75,
+        "chroma": 0.3
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

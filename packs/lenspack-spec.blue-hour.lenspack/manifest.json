@@ -1,0 +1,16 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/blue-hour",
+  "version": "1.0.0",
+  "name": "Blue Hour",
+  "author": "@lenspack-spec",
+  "summary": "Cool, calm dusk: navy shadows and a hint of violet.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "thumbnail": "thumb.png"
+}

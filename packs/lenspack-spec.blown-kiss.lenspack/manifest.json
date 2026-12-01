@@ -1,0 +1,63 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/blown-kiss",
+  "version": "1.0.0",
+  "name": "Blown Kiss",
+  "author": "@lenspack-spec",
+  "summary": "Pout a kiss and hearts float up; wink and your eyes sparkle.",
+  "license": "CC0-1.0",
+  "required": [
+    "triggers",
+    "triggerShapes2",
+    "triggerModes"
+  ],
+  "requires": [
+    "faceTracking"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "fade",
+      "intensity": 0.2
+    }
+  ],
+  "triggers": [
+    {
+      "blendshape": "kiss",
+      "threshold": 0.5,
+      "mode": "once",
+      "overlay": {
+        "image": "hearts0.png",
+        "frames": [
+          "hearts1.png",
+          "hearts2.png",
+          "hearts3.png",
+          "hearts4.png",
+          "hearts5.png"
+        ],
+        "fps": 12,
+        "anchor": "mouth",
+        "scale": 1.9,
+        "offsetY": 0.68
+      }
+    },
+    {
+      "blendshape": "wink",
+      "threshold": 0.6,
+      "mode": "once",
+      "overlay": {
+        "image": "twinkle0.png",
+        "frames": [
+          "twinkle1.png"
+        ],
+        "fps": 8,
+        "anchor": "eyes",
+        "scale": 1.5,
+        "blend": "screen"
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

@@ -1,7 +1,7 @@
 {
   "lenspack": 4,
   "id": "@lenspack-spec/log-to-daylight",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Log to Daylight",
   "author": "@lenspack-spec",
   "summary": "For Apple Log footage: a gentle daylight rendering to Rec.709.",

@@ -1,7 +1,7 @@
 {
   "lenspack": 4,
   "id": "@lenspack-spec/harbour-teal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Harbour Teal",
   "author": "@lenspack-spec",
   "summary": "Teal shadows, warm highlights, a firm contrast.",

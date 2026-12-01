@@ -1,0 +1,37 @@
+{
+  "lenspack": 4,
+  "id": "@lens/heart-shades",
+  "version": "1.0.0",
+  "name": "Heart Shades",
+  "author": "@lens",
+  "summary": "Heart-shaped rose-tint shades that turn with your head, on a soft pink glow.",
+  "license": "CC0-1.0",
+  "required": [
+    "overlays"
+  ],
+  "requires": [
+    "faceTracking"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.2,
+      "params": {
+        "threshold": 0.75,
+        "radius": 0.02
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "image": "hearts.png",
+      "anchor": "eyes",
+      "scale": 1.1,
+      "pose": "full"
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

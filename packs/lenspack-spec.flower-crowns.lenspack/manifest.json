@@ -1,0 +1,42 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/flower-crowns",
+  "version": "1.0.0",
+  "name": "Flower Crowns",
+  "author": "@lenspack-spec",
+  "summary": "A crown of flowers on every face, each person in their own colours.",
+  "license": "CC0-1.0",
+  "required": [
+    "overlays"
+  ],
+  "requires": [
+    "faceTracking"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.2,
+      "params": {
+        "threshold": 0.8,
+        "radius": 0.02
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "image": "roses.png",
+      "variants": [
+        "daisies.png",
+        "lavender.png",
+        "marigolds.png"
+      ],
+      "anchor": "forehead",
+      "scale": 1.3,
+      "offsetY": 0.05
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

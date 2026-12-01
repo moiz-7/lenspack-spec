@@ -1,0 +1,57 @@
+{
+  "lenspack": 4,
+  "id": "@lens/butterfly-crown",
+  "version": "1.0.0",
+  "name": "Butterfly Crown",
+  "author": "@lens",
+  "summary": "Pastel butterflies flutter in a ring behind your head; one lands in your hair.",
+  "license": "CC0-1.0",
+  "required": [
+    "overlays"
+  ],
+  "requires": [
+    "faceTracking"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.2,
+      "params": {
+        "threshold": 0.8,
+        "radius": 0.02
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "image": "ring0.png",
+      "frames": [
+        "ring1.png",
+        "ring2.png",
+        "ring3.png"
+      ],
+      "fps": 8,
+      "anchor": "head",
+      "scale": 1.55,
+      "offsetY": -0.2,
+      "behindPerson": true
+    },
+    {
+      "image": "perch0.png",
+      "frames": [
+        "perch1.png",
+        "perch2.png",
+        "perch3.png"
+      ],
+      "fps": 8,
+      "anchor": "forehead",
+      "scale": 0.3,
+      "offsetX": 0.34,
+      "offsetY": 0.12
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

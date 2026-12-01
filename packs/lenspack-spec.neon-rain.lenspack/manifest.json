@@ -1,0 +1,26 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/neon-rain",
+  "version": "1.0.0",
+  "name": "Neon Rain",
+  "author": "@lenspack-spec",
+  "summary": "City night: teal shadows, magenta highlights that glow.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.35,
+      "params": {
+        "threshold": 0.7,
+        "radius": 0.025
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

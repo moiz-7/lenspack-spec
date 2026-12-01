@@ -1,0 +1,16 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/terracotta",
+  "version": "1.0.0",
+  "name": "Terracotta",
+  "author": "@lenspack-spec",
+  "summary": "Sunbaked clay: oranges forward, skies dusty, greens olive.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "thumbnail": "thumb.png"
+}

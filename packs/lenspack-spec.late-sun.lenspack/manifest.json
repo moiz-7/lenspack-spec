@@ -1,0 +1,26 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/late-sun",
+  "version": "1.0.0",
+  "name": "Late Sun",
+  "author": "@lenspack-spec",
+  "summary": "Low golden light: amber highlights, soft brown shadows.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.25,
+      "params": {
+        "threshold": 0.8,
+        "radius": 0.025
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

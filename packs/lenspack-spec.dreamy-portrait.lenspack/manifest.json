@@ -1,0 +1,39 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/dreamy-portrait",
+  "version": "1.0.0",
+  "name": "Dreamy Portrait",
+  "author": "@lenspack-spec",
+  "summary": "Your background melts into a soft blur, highlights glow, skin stays true.",
+  "license": "CC0-1.0",
+  "required": [
+    "background"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "bloom",
+      "intensity": 0.3,
+      "params": {
+        "threshold": 0.7,
+        "radius": 0.03
+      }
+    },
+    {
+      "type": "halation",
+      "intensity": 0.15,
+      "params": {
+        "threshold": 0.8,
+        "radius": 0.012
+      }
+    }
+  ],
+  "background": {
+    "mode": "blur",
+    "amount": 0.7
+  },
+  "skinProtect": 0.5,
+  "thumbnail": "thumb.png"
+}

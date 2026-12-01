@@ -1,0 +1,43 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/bunny-ears",
+  "version": "1.0.0",
+  "name": "Bunny Ears",
+  "author": "@lenspack-spec",
+  "summary": "Soft bunny ears that rise from behind your head and turn with it, and rosy cheeks.",
+  "license": "CC0-1.0",
+  "required": [
+    "overlays"
+  ],
+  "requires": [
+    "faceTracking"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "overlays": [
+    {
+      "image": "ears.png",
+      "anchor": "head",
+      "scale": 1.25,
+      "offsetY": 0.2,
+      "pose": "full",
+      "behindPerson": true
+    },
+    {
+      "image": "blush.png",
+      "anchor": "leftCheek",
+      "scale": 0.34,
+      "blend": "multiply",
+      "opacity": 0.4
+    },
+    {
+      "image": "blush.png",
+      "anchor": "rightCheek",
+      "scale": 0.34,
+      "blend": "multiply",
+      "opacity": 0.4
+    }
+  ],
+  "thumbnail": "thumb.png"
+}

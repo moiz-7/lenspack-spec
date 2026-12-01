@@ -1,0 +1,26 @@
+{
+  "lenspack": 4,
+  "id": "@lenspack-spec/peach-fizz",
+  "version": "1.0.0",
+  "name": "Peach Fizz",
+  "author": "@lenspack-spec",
+  "summary": "Pastel and lifted: peachy mids, creamy highlights, a fine grain.",
+  "license": "CC0-1.0",
+  "required": [
+    "lut"
+  ],
+  "lut": {
+    "file": "look.cube"
+  },
+  "effects": [
+    {
+      "type": "grain",
+      "intensity": 0.12,
+      "params": {
+        "size": 0.001,
+        "roughness": 0.4
+      }
+    }
+  ],
+  "thumbnail": "thumb.png"
+}
