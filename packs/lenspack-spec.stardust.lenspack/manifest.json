@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "name": "Stardust",
   "author": "@lenspack-spec",
-  "summary": "Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter needs the front camera of a Face ID iPhone.",
+  "summary": "Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter is painted on the face mesh, so it needs the selfie camera.",
   "license": "CC0-1.0",
   "required": [
     "facePaint"

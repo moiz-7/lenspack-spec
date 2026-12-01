@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "sequence": 3,
+  "sequence": 4,
   "packs": [
     {
       "name": "Sunset Fade",
@@ -597,13 +597,13 @@
     {
       "name": "Stardust",
       "author": "@lenspack-spec",
-      "summary": "Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter needs the front camera of a Face ID iPhone.",
+      "summary": "Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter is painted on the face mesh, so it needs the selfie camera.",
       "fileName": "lenspack-spec.stardust.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.stardust.lenspack",
-      "sha256": "037c41a380ceb674358522952650b8a5c04675cf69c52eee8fc1d4a17673356a",
+      "sha256": "8e6c9b65e6fa12c71640e623cf5511bbf081734ecf22ec8677f65f4ed2af2f2b",
       "id": "@lenspack-spec/stardust",
       "version": "1.0.0",
-      "size": 295364,
+      "size": 295367,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,
@@ -616,13 +616,13 @@
     {
       "name": "Sun Freckles",
       "author": "@lenspack-spec",
-      "summary": "Freckles across your nose and cheeks and a warm, sunny grade. The freckles need the front camera of a Face ID iPhone.",
+      "summary": "Freckles across your nose and cheeks and a warm, sunny grade. The freckles are painted on the face mesh, so they need the selfie camera.",
       "fileName": "lenspack-spec.sun-freckles.lenspack",
       "url": "https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/dist/lenspack-spec.sun-freckles.lenspack",
-      "sha256": "2471e76238e99cb3d0a0a16b35f86b332ecbc01718940e1ba55c93c43dc4069c",
+      "sha256": "deacc1621ba3dcefd051dcd976fcd1d610194b5bda7895519956d41b9337c26f",
       "id": "@lenspack-spec/sun-freckles",
       "version": "1.0.0",
-      "size": 122456,
+      "size": 122461,
       "license": "CC0-1.0",
       "kind": "pack",
       "lenspack": 4,

@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "name": "Sun Freckles",
   "author": "@lenspack-spec",
-  "summary": "Freckles across your nose and cheeks and a warm, sunny grade. The freckles need the front camera of a Face ID iPhone.",
+  "summary": "Freckles across your nose and cheeks and a warm, sunny grade. The freckles are painted on the face mesh, so they need the selfie camera.",
   "license": "CC0-1.0",
   "required": [
     "facePaint"

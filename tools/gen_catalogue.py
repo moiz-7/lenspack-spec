@@ -1207,15 +1207,15 @@ def launch_looks():
                        {"image": "blush.png", "anchor": "rightCheek", "scale": 0.34, "blend": "multiply", "opacity": 0.4}],
              required=["overlays"]),
         dict(id="@lenspack-spec/sun-freckles", name="Sun Freckles", license=CC0,
-             summary="Freckles across your nose and cheeks and a warm, sunny grade. The freckles need "
-                     "the front camera of a Face ID iPhone.",
+             summary="Freckles across your nose and cheeks and a warm, sunny grade. The freckles are "
+                     "painted on the face mesh, so they need the selfie camera.",
              art={"freckles.png": freckle_paint()}, grade=grade_sunkissed,
              facePaint={"image": "freckles.png", "blend": "multiply", "opacity": 0.75},
              effects=[{"type": "bloom", "intensity": 0.15, "params": {"threshold": 0.8, "radius": 0.02}}],
              required=["facePaint"]),
         dict(id="@lenspack-spec/stardust", name="Stardust", license=CC0,
-             summary="Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter "
-                     "needs the front camera of a Face ID iPhone.",
+             summary="Twinkling glitter swept along your cheekbones, on a lavender glow. The glitter is "
+                     "painted on the face mesh, so it needs the selfie camera.",
              art={f"dust{i}.png": img for i, img in enumerate(stardust)}, grade=grade_lavender,
              facePaint={"image": "dust0.png", "frames": ["dust1.png", "dust2.png"], "fps": 6, "blend": "screen",
                         "opacity": 0.9},
