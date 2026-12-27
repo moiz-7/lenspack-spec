@@ -1,0 +1,10 @@
+/* Lens's own colours: docs/web in the app repository uses the same ones. */
+:root {
+  --ifm-color-primary: #8a6d12;
+  --ifm-font-family-base: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+html[data-theme='dark'] {
+  --ifm-color-primary: #dcbe50;
+  --ifm-background-color: #000;
+  --ifm-navbar-background-color: #000;
+}
