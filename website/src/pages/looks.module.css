@@ -1,0 +1,20 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 32px 20px;
+  padding: 0;
+  list-style: none;
+}
+.grid img, .blank {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 14px;
+  background: var(--ifm-color-emphasis-200);
+}
+.blank { background: linear-gradient(160deg, #3a73cc 0%, #f29e66 62%, #2e5c47 63%, #1f3b2f 100%); }
+.grid h2 { font-size: 1.1rem; margin: 12px 0 4px; }
+.grid p { margin: 0 0 4px; font-size: 0.9rem; }
+.credit { color: var(--ifm-color-emphasis-700); overflow-wrap: anywhere; }
+.actions { display: flex; gap: 16px; }

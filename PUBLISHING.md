@@ -217,21 +217,41 @@ git tag -f v1 v1.0.0 && git push -f origin v1
 
 A breaking change to the action's inputs or outputs gets `v2`; `v1` stays where it is.
 
+## The site
+
+`website/` is a [Docusaurus](https://docusaurus.io) site with no text of its own. Its pages are
+`README.md`, `SPEC.md` and this file; its Looks page is `index.json`. Edit those and the site
+follows. A broken link or heading anchor between pages fails the build.
+
+```
+cd website && npm ci --ignore-scripts && npm start
+```
+
+`.github/workflows/site.yml` builds it on every pull request and publishes it from `main`, and
+again after `sign-index` so the index and its signature match.
+
+**One-time setup:** *Settings → Pages → Source*: **GitHub Actions**. Until then the deploy job
+fails; nothing else is affected. The address is `https://moiz-7.github.io/lenspack-spec/`.
+
+No analytics, ever. The site uses single Docusaurus plugins instead of `preset-classic`, which
+brings in Google Analytics and Algolia.
+
 ## Hosting: our own domain on GitHub Pages (later)
 
 Today the app reads `https://raw.githubusercontent.com/moiz-7/lenspack-spec/main/index.json`,
 which already sends `ETag` and `Cache-Control`. The app revalidates through the system URL cache
-(no code change for a new host). To move to a domain you own:
+(no code change for a new host). The site also serves `index.json`, its signature, `dist/`,
+`packs/`, `examples/` and `schema/` at the same paths. To move to a domain you own:
 
-1. *Settings → Pages*: deploy from branch `main`, folder `/` (root).
-2. Add the custom domain (e.g. `looks.example.com`) there; create the DNS `CNAME` record it asks
-   for; tick *Enforce HTTPS* once the certificate is issued.
+1. *Settings → Pages*: add the custom domain (e.g. `looks.example.com`); create the DNS `CNAME`
+   record it asks for; tick *Enforce HTTPS* once the certificate is issued.
+2. In `website/docusaurus.config.js` set `url` to `https://looks.example.com` and `baseUrl` to `/`.
 3. Set `catalogue.json` → `baseURL` to `https://looks.example.com/` and run
    `tools/build_index.py` (every archive URL changes, so `sequence` rises and CI re-signs).
 4. In the app, set `MarketplaceViewModel.defaultIndexURL` to `https://looks.example.com/index.json`
    and ship it. Keep the raw URL working (don't delete files) until old builds age out.
 
-No analytics, ever: Pages logs are not ours to read, and nothing in the app identifies a user.
+GitHub Pages' own logs are not ours to read, and nothing in the app identifies a user.
 
 ## Appendix — first-time publishing (for forks)
 
